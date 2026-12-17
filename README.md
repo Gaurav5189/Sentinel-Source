@@ -30,7 +30,7 @@ app.py               → Streamlit UI, pipeline orchestration
 ### 1. Clone & Install
 
 ```bash
-git clone https://github.com/your-username/Sentinel-Source.git
+git clone https://github.com/Gaurav5189/Sentinel-Source.git
 cd Sentinel-Source
 python -m venv venv
 venv\Scripts\activate        # Windows
